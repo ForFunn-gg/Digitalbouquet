@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: theme("colors.paper");
+  color: theme("colors.ink");
+}
+
+/* Visible keyboard focus everywhere — accessibility floor, not optional */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid theme("colors.moss.500");
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Signature: organic "petal" frame used on product imagery */
+.petal-frame {
+  border-radius: 2rem 0.5rem 2rem 0.5rem;
+  overflow: hidden;
+}
+
+/* Signature: register-tape ticket used on the POS + receipts */
+.ticket-edge-top {
+  background-image: radial-gradient(
+    circle at 8px 0px,
+    transparent 8px,
+    currentColor 8.5px
+  );
+  background-size: 16px 8px;
+  background-repeat: repeat-x;
+  height: 8px;
+}
+
+.ticket-edge-bottom {
+  background-image: radial-gradient(
+    circle at 8px 8px,
+    transparent 8px,
+    currentColor 8.5px
+  );
+  background-size: 16px 8px;
+  background-repeat: repeat-x;
+  height: 8px;
+}
+
+::selection {
+  background-color: theme("colors.rose.300");
+  color: theme("colors.ink");
+}
