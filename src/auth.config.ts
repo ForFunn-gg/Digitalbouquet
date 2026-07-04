@@ -3,9 +3,10 @@ import type { NextAuthConfig } from "next-auth";
 /**
  * Edge-safe NextAuth config: callbacks + pages only, no providers.
  * Providers (which need Prisma + bcrypt, both Node-only) are added in auth.ts.
- * middleware.ts imports only this file, so the edge bundle stays clean.
+ * proxy.ts imports only this file, so the edge bundle stays clean.
  */
 export const authConfig: NextAuthConfig = {
+  trustHost: true,
   pages: {
     signIn: "/login",
   },

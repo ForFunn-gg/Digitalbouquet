@@ -2,8 +2,6 @@ import NextAuth from "next-auth";
 import { NextResponse } from "next/server";
 import { authConfig } from "@/auth.config";
 
-// A second, edge-safe NextAuth instance built only from the shared config —
-// this is what lets middleware run without bundling Prisma or bcrypt.
 const { auth } = NextAuth(authConfig);
 
 export default auth((req) => {

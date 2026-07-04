@@ -28,7 +28,7 @@ export function Navbar() {
             <circle cx="12" cy="12" r="2.6" fill="currentColor" />
           </svg>
           <span className="font-display text-xl font-medium tracking-tight text-ink">
-            FloraSync
+            Bouquet
           </span>
         </Link>
 
